@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Draw</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+
+    <div class="app-wrapper">
+        <aside class="toolbar-left">
+            <h3>Tools</h3>
+                <button id="brush"><i class="fas fa-paint-brush"></i>Brush</button>
+                <button id="line"><i class="fas fa-slash"></i>Line</button>
+                <button id="ellipse"><i class="far fa-circle"></i>Ellipse</button>
+                <button id="triangle"><i class="fas fa-play fa-rotate-270"></i>Triangle</button>
+                <button id="rectangle"><i class="far fa-square"></i>Rectangle</button>
+           <hr>
+            <label>Pen color</label>
+                <input type="color" id="pickPenColor">
+                <button class="colorbtn" id="black" onclick="changeColor('Black')">
+                    <i class="fas fa-circle" style="color: #000000;"></i>Black</button>
+                <button class="colorbtn" id="green" onclick="changeColor('Green')">
+                    <i class="fas fa-circle" style="color: #00ff00;"></i>Green</button>
+                <button class="colorbtn" id = "pink" onclick="changeColor('Pink')">
+                    <i class="fas fa-circle" style="color: #ff10db;"></i>Pink</button>
+                <button class="colorbtn" id="yellow" onclick="changeColor('Yellow')">
+                    <i class="fas fa-circle" style="color: #d9ff00;"></i>Yellow</button>
+                <button class="colorbtn" id="blue" onclick="changeColor('Blue')">
+                    <i class="fas fa-circle" style="color: #2020fc;"></i>Blue</button>
+                <button class="colorbtn" id="purple" onclick="changeColor('Purple')">
+                    <i class="fas fa-circle" style="color: #ae00ff;"></i>Purple</button>
+
+                
+
+        </aside>
+
+        <main id="canvas-container" style="position: relative;">
+                
+                    <canvas id="backgroundCanvas" style="position:absolute; left:0; top:0; z-index:0;">Background canvas.</canvas>
+                    <canvas id="draw" style="position:absolute; left:0; top:0; z-index:1;">
+                        Drawing canvas.
+                    </canvas>
+                
+        </main>
+
+        <aside class="sidebar-right">
+            <h3>Edit Drawings</h3>
+            <hr>
+                <label>Brush size</label>
+                <input type="range" min="1" max="100" value="50" class="slider" id="size_slide">
+
+                
+                <hr>
+                <label>Background color</label>
+                <input type="color" id="pickBGColor">
+            <div class="actions">
+                    <button id="undo"><i class="fas fa-undo"></i>Undo</button>
+                    <button id="redo"><i class="fas fa-redo"></i>Redo</button>
+                    <hr>
+                    <h3>Export drawing</h3>
+                    <hr>
+                    <button id="png"><i class="fas fa-file-image"></i>PNG</button>
+                    <button id="jpeg"><i class="fas fa-file-image"></i>JPEG</button>
+                    <button id="svg"><i class="fas fa-file-code"></i>SVG</button>
+            </div>
+            <hr>
+            <h3>Layers</h3>
+            <div id="list"></div>
+        </aside>
+    </div>
+    
+    <script src="index.js"></script>
+
+    
+    
+</body>
+</html>

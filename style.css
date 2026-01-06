@@ -1,0 +1,140 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: sans-serif;
+    background-color: #eeb7d7;
+    color: #e0e0e0;
+    height: 100vh;
+    overflow: hidden; 
+}
+
+
+.app-wrapper {
+    display: flex;
+    height: 100vh;
+    width: 100vw;
+}
+
+
+aside {
+    width: 220px;
+    background-color: #f5b7ead3;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    border-right: 1px solid #333;
+    z-index: 10;
+}
+
+.sidebar-right {
+    border-right: none;
+    border-left: 1px solid #333;
+}
+
+
+#canvas-container {
+    flex-grow: 1; 
+    position: relative;
+    background-color: #2b2b2b;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: auto;
+}
+
+canvas {
+    position: absolute;
+    cursor: crosshair;
+    background-color: transparent;
+    box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+
+
+button {
+    background-color: #0d0016ca;
+    color: white;
+    border: 1px solid #444;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover { background-color: #ffa4de; border-color: #007bff; }
+button:active { background-color: #fabdf0; }
+
+
+#list {
+    margin-top: 10px;
+    overflow-y: auto;
+    max-height: 400px;
+}
+
+#list div {
+    background: #2d2d2d;
+    padding: 8px;
+    margin-bottom: 5px;
+    border-radius: 4px;
+    font-size: 13px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+h3 {
+    font-size: 14px;
+    text-transform: uppercase;
+    color: #320b2d;
+    margin-bottom: 5px;
+}
+
+hr { border: 0; border-top: 1px solid #333; margin: 10px 0; }
+label {
+    color: #320b2d;
+}
+button i {
+    margin-right: 8px; 
+    width: 16px;       
+    text-align: center;
+}
+
+.actions {
+    display: flex;
+    gap: 5px;
+    flex-wrap: wrap;
+}
+.actions button {
+    flex: 1; 
+    min-width: 45px;
+}
+
+.colorbtn{
+    text-align: left;
+    
+}
+
+#size_slide {
+    appearance: none;
+    width: 100%;
+    height: 10px; 
+    background: linear-gradient(to right, #e9e9e9, #fb76a9); 
+    border-radius: 10px;
+    outline: none;
+    margin: 15px 0;
+    border: 1px solid #333;
+}
+
+
+#size_slide::-webkit-slider-thumb {
+    appearance: none;
+    width: 20px;
+    height: 20px;
+    background: rgb(255, 255, 255);
+    cursor: pointer;
+    border-radius: 50%;
+    border: 3px solid #fb76a9; 
+    transition: 0.2s ease-in-out;
+}
+
+
